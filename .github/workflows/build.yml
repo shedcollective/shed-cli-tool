@@ -49,7 +49,7 @@ jobs:
               run: composer build
 
             - name: Upload binary
-              uses: actions/upload-artifact@v4
+              uses: actions/upload-artifact@v7
               with:
                   name: shed-binary
                   path: dist/shed
