@@ -6,6 +6,7 @@ updates:
   - "/vendor-bin/box"
   schedule:
     interval: weekly
+    day: monday
   open-pull-requests-limit: 5
   cooldown:
     default-days: 5
@@ -35,6 +36,7 @@ updates:
   directory: "/"
   schedule:
     interval: weekly
+    day: monday
   open-pull-requests-limit: 5
   cooldown:
     default-days: 5
