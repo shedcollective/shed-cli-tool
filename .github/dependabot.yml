@@ -1,33 +1,43 @@
 version: 2
 updates:
-  - package-ecosystem: composer
-    directories:
-      - "/"
-      - "/vendor-bin/box"
-    schedule:
-      interval: weekly
-    labels: [dependencies, security, php]
-    assignees: [hellopablo]
-    groups:
-      composer-security:
-        applies-to: security-updates
-        patterns: ["*"]
-      composer-minor-patch:
-        applies-to: version-updates
-        patterns: ["*"]
-        update-types: [minor, patch]
-
-  - package-ecosystem: github-actions
-    directory: "/"
-    schedule:
-      interval: weekly
-    labels: [dependencies, security, github-actions]
-    assignees: [hellopablo]
-    groups:
-      github-actions-security:
-        applies-to: security-updates
-        patterns: ["*"]
-      github-actions-minor-patch:
-        applies-to: version-updates
-        patterns: ["*"]
-        update-types: [minor, patch]
+- package-ecosystem: composer
+  directories:
+  - "/"
+  - "/vendor-bin/box"
+  schedule:
+    interval: weekly
+  open-pull-requests-limit: 5
+  cooldown:
+    default-days: 5
+  labels:
+  - dependencies
+  - security
+  - php
+  assignees:
+  - hellopablo
+  groups:
+    composer-minor-patch:
+      update-types:
+      - minor
+      - patch
+  ignore:
+  - dependency-name: elasticsearch/elasticsearch
+    update-types:
+    - version-update:semver-major
+- package-ecosystem: github-actions
+  directory: "/"
+  schedule:
+    interval: weekly
+  open-pull-requests-limit: 5
+  cooldown:
+    default-days: 5
+  labels:
+  - dependencies
+  - security
+  - github-actions
+  assignees:
+  - hellopablo
+  groups:
+    github-actions:
+      patterns:
+      - "*"
