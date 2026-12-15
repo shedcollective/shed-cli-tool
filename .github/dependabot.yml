@@ -20,6 +20,13 @@ updates:
       update-types:
       - minor
       - patch
+    composer-security-minor-patch:
+      applies-to: security-updates
+      patterns:
+      - "*"
+      update-types:
+      - minor
+      - patch
   ignore:
   - dependency-name: elasticsearch/elasticsearch
     update-types:
@@ -39,5 +46,9 @@ updates:
   - hellopablo
   groups:
     github-actions:
+      patterns:
+      - "*"
+    github-actions-security:
+      applies-to: security-updates
       patterns:
       - "*"
