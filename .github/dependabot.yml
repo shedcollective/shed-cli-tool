@@ -5,8 +5,7 @@ updates:
   - "/"
   - "/vendor-bin/box"
   schedule:
-    interval: weekly
-    day: monday
+    interval: monthly
   open-pull-requests-limit: 5
   cooldown:
     default-days: 5
@@ -34,8 +33,7 @@ updates:
 - package-ecosystem: github-actions
   directory: "/"
   schedule:
-    interval: weekly
-    day: monday
+    interval: monthly
   open-pull-requests-limit: 5
   cooldown:
     default-days: 5
