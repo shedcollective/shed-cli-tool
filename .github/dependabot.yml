@@ -19,6 +19,8 @@ updates:
       update-types:
       - minor
       - patch
+      patterns:
+      - "*"
     composer-security-minor-patch:
       applies-to: security-updates
       patterns:
