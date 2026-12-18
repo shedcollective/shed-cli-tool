@@ -25,3 +25,6 @@ yarn.lock @hellopablo
 /resources/js/ @hellopablo
 /resources/css/ @hellopablo
 /frontend/ @hellopablo
+
+# Agent tooling is not code-owned
+/.agents/
