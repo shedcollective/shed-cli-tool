@@ -28,7 +28,7 @@
         "kriswallsmith/buzz": "1.*",
         "google/apiclient": "2.*",
         "aws/aws-sdk-php": "3.*",
-        "phpseclib/phpseclib": "3.*",
+        "phpseclib/phpseclib": "4.*",
         "monolog/monolog": "3.*",
         "psr/cache": "3.*"
     },
